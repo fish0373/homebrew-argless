@@ -10,7 +10,7 @@ argless init
 ```
 
 If your Homebrew version predates the trust command, skip that step.
-The formula builds from the verified release source archive with Go.
+Homebrew verifies and installs the prebuilt release binary for macOS or Linux on ARM64 or x86-64. Go is not required.
 
 ## Upgrade
 
@@ -21,4 +21,4 @@ brew upgrade argless
 
 ## Maintenance
 
-The Argless release workflow updates the formula URL and SHA-256 after publishing a stable release. The formula uses the dependencies bundled in the source archive.
+The Argless release workflow updates the version and SHA-256 checksums for all four platforms after publishing a stable release.
