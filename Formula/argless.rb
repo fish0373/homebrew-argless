@@ -1,28 +1,28 @@
 class Argless < Formula
   desc "Generate and review shell commands from natural language"
   homepage "https://github.com/fish0373/argless"
-  version "1.0.1"
+  version "1.1.0"
   license "GPL-3.0-only"
 
   on_macos do
     on_arm do
       url "https://github.com/fish0373/argless/releases/download/v#{version}/argless_darwin_arm64.tar.gz"
-      sha256 "8bbe68bb9229522299bb6feaf96310a8061676c35e2f647614585bcdaaea90c6"
+      sha256 "225958cb4259a3bac44b9f55a9573aeaece3d89acd78d59411b0676c6b6b1d28"
     end
     on_intel do
       url "https://github.com/fish0373/argless/releases/download/v#{version}/argless_darwin_amd64.tar.gz"
-      sha256 "a81417cca4efff5925cc48c46a495dc311523fa304ecf04435c1cbcfe7a87c0f"
+      sha256 "c2ca5b94e1a912b0bd2dc2946bf8514e3c534cb027b325d96ff44be3c53c1c0f"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/fish0373/argless/releases/download/v#{version}/argless_linux_arm64.tar.gz"
-      sha256 "a64d147807a49c5f766d07c8a0386ff571084385b5bff002fb0b2b7cc9dc68af"
+      sha256 "40c7236263162cbc68b6e4c71ddd81544d9263e75ccd0bd5ee8ada7add8a619d"
     end
     on_intel do
       url "https://github.com/fish0373/argless/releases/download/v#{version}/argless_linux_amd64.tar.gz"
-      sha256 "8fac1831284eac61729d695d6fdeec750c024b5f3138adeb32eda8e6edcc8a8f"
+      sha256 "b8a32eabb1e5e16de3f543e60df7906e73d795a0377f03bf1dbafa7f12c2f45f"
     end
   end
 
